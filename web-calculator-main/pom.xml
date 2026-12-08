@@ -3,7 +3,7 @@
 <groupId>com.web.cal</groupId>
 <artifactId>webapp</artifactId>
 <packaging>war</packaging>
-<version>4.13.1</version>
+<version>0.1</version>
 <name>WebAppCal Maven Webapp</name>
 <url>http://maven.apache.org</url>
 <properties>
@@ -15,7 +15,7 @@
 <dependency>
 <groupId>junit</groupId>
 <artifactId>junit</artifactId>
-<version>4.8.2</version>
+<version>4.13.1</version>
 <scope>test</scope>
 </dependency>
 <dependency>
